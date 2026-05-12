@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRAS Nelson Mandela</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mensagem" class="mensagem"></div>
+    <div class="overlay"></div>
+
+    <main class="container">
+        <section class="left">
+            <div class="logo-area">
+                <span class="tag">Sistema Oficial</span>
+                <h1>CRAS <br>Nelson Mandela</h1>
+                <p>Plataforma Inteligente de consulta de CEP. Para atendimento social e localização de endereços.</p>
+            </div>
+        </section>
+
+        <section class="right">
+            <div class="card">
+                <div class="card-top">
+                    <h2>Consultar CEP</h2>
+                    <p>Digite um CEP válido para localizar o endereço.</p>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="cep" placeholder="Ex: 21010125" maxlength="8">
+                    <button onclick="buscarCEP()">Buscar</button>
+                </div>
+
+                <div id="resultado">
+                    <p><strong>Rua: </strong><span id="rua"></span></p>
+                    <p><strong>Bairro: </strong><span id="bairro"></span></p>
+                    <p><strong>Cidade: </strong><span id="cidade"></span></p>
+                    <p><strong>Estado: </strong><span id="estado"></span></p>
+                </div>
+
+                <div id="mapa-container">
+                    <iframe id="mapa" src="" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>CRAS Nelson Mandela</h2>
+                <p>Sistema Inteligente de consulta e validação de CEP</p>
+            </div>
+            <div class="footer-links">
+                <h3>Serviços</h3>
+                <a href="#">Consulta de CEP</a>
+                <a href="#">Localização</a>
+                <a href="#">Atendimentos</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p><strong>Bonsucesso - Rio de Janeiro - RJ</strong></p>
+                <p>21 96879-2468</p>
+                <p>crasnelsonmandela.smas@prefeitura.rio</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 CRAS Nelson Mandela - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
